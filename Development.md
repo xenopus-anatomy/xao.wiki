@@ -33,7 +33,7 @@ $ robot convert --input xenopus_anatomy.owl --format obo --output xenopus_anatom
 
 When it is time to make a new XAO release, merge any changes that should be included in the release with the `master` branch. Sync the OWL and OBO versions of the ontology if necessary and commit the changes.
 
-Run the [checkup](https://github.com/xenopus-anatomy/xao/blob/master/doc/utilities.md#checkup) utility to ensure that the ontology has a complete `is_a` structure and all terms have definitions and valid stage ranges. Fix and commit any outstanding issues.
+Run the [checkup](https://github.com/xenopus-anatomy/xao/wiki/Utilities#checkup) utility to ensure that the ontology has a complete `is_a` structure and all terms have definitions and valid stage ranges. Fix and commit any outstanding issues.
 
 In Protégé, update the Ontology Version IRI so it contains the date of the release:
 
