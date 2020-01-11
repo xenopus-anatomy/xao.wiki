@@ -14,24 +14,22 @@ Before creating new terms (OWL classes) in Protégé, configure it to generate p
 
 After creating each new class, add the following annotations:
 
- - has_obo_namespace: `xenopus_anatomy`
- - id: `XAO:<number>`
+ - has_obo_namespace: xenopus_anatomy
+ - id: XAO:<number>
 
-If the IRI of the new class is, for example, *http://purl.obolibrary.org/obo/XAO_0005084*, then the id annotation value should be *XAO:0005084*.
+If the IRI of the new class is, for example, http://purl.obolibrary.org/obo/XAO_0005084, then the id annotation value should be XAO:0005084.
 
 ### Workflow
 
 Ontology updates should be made in one or more [Git](https://git-scm.com/) branches. A long-lived or jointly developed branch should be pushed to the server.
 
-Keep the `xenopus_anatomy` OWL and OBO files in sync within the current branch, as the Python utilities rely on the latter. Install and use the [ROBOT](https://github.com/ontodev/robot) tool to convert from OWL to OBO, with the following command:
+Keep the xenopus_anatomy OWL and OBO files in sync within the current branch, as the Python utilities rely on the latter. Install and use the [ROBOT](https://github.com/ontodev/robot) tool to convert from OWL to OBO. Open a terminal, change to the root directory of the repository, and run:
 
-```{console}
-$ robot convert --input xenopus_anatomy.owl --format obo --output xenopus_anatomy.obo
-```
+`robot convert --input xenopus_anatomy.owl --format obo --output xenopus_anatomy.obo`
 
 ## Making a release
 
-When it is time to make a new XAO release, merge any changes that should be included in the release with the `master` branch. Sync the OWL and OBO versions of the ontology if necessary and commit the changes.
+When it is time to make a new XAO release, merge any changes that should be included in the release with the master branch. Sync the OWL and OBO versions of the ontology if necessary and commit the changes.
 
 Run the [checkup](https://github.com/xenopus-anatomy/xao/wiki/Utilities#checkup) utility to ensure that the ontology has a complete `is_a` structure and all terms have definitions and valid stage ranges. Fix and commit any outstanding issues.
 
@@ -47,11 +45,9 @@ Add or update any other comments as needed.
 
 Sync the OWL and OBO files one more time, commit, and push the changes to the server.
 
-Set a Git tag with a `v` prefix. The version must be exactly the same as the one you put in the OBO file header, e.g.:
+Set a Git tag with a 'v' prefix. The version must be exactly the same as the one you put in the OBO file header, e.g.:
 
-```{console}
-$ git tag v7.0
-```
+`git tag v7.0`
 
 Push the updates to the server.
 
