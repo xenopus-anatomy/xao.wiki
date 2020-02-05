@@ -25,7 +25,7 @@ Ontology updates should be made in one or more [Git](https://git-scm.com/) branc
 
 Keep the xenopus_anatomy OWL and OBO files in sync within the current branch, as the Python utilities rely on the latter. Install and use the [ROBOT](https://github.com/ontodev/robot) tool to convert from OWL to OBO. Open a terminal, change to the root directory of the repository, and run:
 
-`robot convert --input xenopus_anatomy.owl --format obo --output xenopus_anatomy.obo`
+`$ robot convert --input xenopus_anatomy.owl --format obo --output xenopus_anatomy.obo`
 
 ## Making a release
 
@@ -47,7 +47,7 @@ Sync the OWL and OBO files one more time, commit, and push the changes to the se
 
 Set a Git tag with a 'v' prefix. The version must be exactly the same as the one you put in the OBO file header, e.g.:
 
-`git tag v7.0`
+`$ git tag v7.0`
 
 Push the updates to the server.
 
