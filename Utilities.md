@@ -1,12 +1,12 @@
 ### Checkup
 
-The **checkup.py** script loads the OBO version of the ontology, detects missing is_a parents, definitions, and start/end stages, and flags any inconsistencies in the stage ranges of related terms. Open a terminal, navigate to the root xao directory and run:
+The `checkup.py` program loads the OBO version of the ontology, detects missing is_a parents, definitions, and start/end stages, and flags any inconsistencies in the stage ranges of related terms. Open a terminal, navigate to the root `xao` directory and run:
 
 `$ ./utilities/checkup.py`
 
 ### Dictionary
 
-The 'parseont' module constructs a Python dictionary of all anatomy and stage terms in the ontology OBO file. You can load it via the command line after navigating to the **utilities** directory, starting Python, and running:
+The `parseont` module constructs a Python dictionary of all anatomy and stage terms from the OBO file. You can load it via the command line after navigating to the `utilities` directory, launching Python, and running:
 
 ```
 > import parseont
