@@ -17,7 +17,7 @@ After creating each new class, add the following annotations:
  - has_obo_namespace: `xenopus_anatomy`
  - id: `XAO:<number>`
 
-If the IRI of the new class is, for example, `http://purl.obolibrary.org/obo/XAO_0005084`, then the id annotation value should be `XAO:0005084`.
+If the IRI of the new class is, for example, `http://purl.obolibrary.org/obo/XAO_0005328`, then the id annotation value should be `XAO:0005328`.
 
 ### Workflow
 
@@ -33,21 +33,21 @@ Merge any changes that should be included in the release with the master branch.
 
 Run the [checkup](https://github.com/xenopus-anatomy/xao/wiki/Utilities#checkup) utility to ensure that the ontology has a complete `is_a` structure and all terms have definitions and valid stage ranges. Fix and commit any outstanding issues.
 
-In Protégé, update the Ontology Version IRI so it contains the date of the release:
+In Protégé, update the Ontology Version IRI so it contains the date of the release in OBO style:
 
 `http://purl.obolibrary.org/obo/xao/releases/YYYY-MM-DD/xao.owl`
 
 Update the ontology annotations with the new XAO version number, e.g.:
 
-`Version: 7.0`
+`Version: 9`
 
 Add or update any other comments as needed.
 
 Sync the OWL and OBO files one more time, commit, and push the changes to the server.
 
-Set a Git tag with a 'v' prefix. The version must be exactly the same as the one you put in the OBO file header, e.g.:
+Set a Git tag with a 'v' prefix. Use the OBO-style release date, e.g.:
 
-`$ git tag v7.0`
+`$ git tag v2020-06-26`
 
 Push the updates to the server.
 
