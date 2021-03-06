@@ -33,11 +33,11 @@ Merge any changes that should be included in the release with the master branch.
 
 Run the [checkup](https://github.com/xenopus-anatomy/xao/wiki/Utilities#checkup) utility to ensure that the ontology has a complete `is_a` structure and all terms have definitions and valid stage ranges. Fix and commit any outstanding issues.
 
-In Protégé, update the Ontology Version IRI so it contains the date of the release in OBO style:
+In Protégé, modify the Ontology Version IRI so it contains the date of the release in the following style:
 
 `http://purl.obolibrary.org/obo/xao/releases/YYYY-MM-DD/xao.owl`
 
-Update the ontology annotations with the new XAO version number, e.g.:
+Update the ontology header annotations with a new Xenbase-assigned XAO version number, e.g.:
 
 `Version: 9`
 
@@ -45,10 +45,8 @@ Add or update any other comments as needed.
 
 Sync the OWL and OBO files one more time, commit, and push the changes to the server.
 
-Set a Git tag with a 'v' prefix. Use the OBO-style release date, e.g.:
+Go to the [releases](https://github.com/xenopus-anatomy/xao/releases) page and draft a new release with the same version number specified in the ontology header. Set a Git tag formatted as the release date with the prefix 'v', e.g.:
 
-`$ git tag v2020-06-26`
-
-Push the updates to the server.
+`v2020-06-26`
 
 A variety of external sites should then pick up the release automatically. A couple of days after the release, check the sites listed on the [README](https://github.com/xenopus-anatomy/xao/blob/master/README.md#browsesearchmetadata) page. If any ontology metadata on [OBO Foundry](http://www.obofoundry.org/ontology/xao.html) needs to be updated, submit an [issue request](https://github.com/OBOFoundry/OBOFoundry.github.io/issues).
