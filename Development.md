@@ -49,4 +49,6 @@ Go to the [releases](https://github.com/xenopus-anatomy/xao/releases) page and d
 
 `v2020-06-26`
 
-A variety of external sites should then pick up the release automatically. A couple of days after the release, check the sites listed on the [README](https://github.com/xenopus-anatomy/xao/blob/master/README.md#browsesearchmetadata) page. If any ontology metadata on [OBO Foundry](http://www.obofoundry.org/ontology/xao.html) needs to be updated, submit an [issue request](https://github.com/OBOFoundry/OBOFoundry.github.io/issues).
+External sites such as the [EBI Ontology Lookup Service](https://www.ebi.ac.uk/ols4/ontologies/xao) and [Ontobee](https://ontobee.org/ontology/XAO) should load the new version automatically within a few days.
+
+If any of the ontology metadata on [OBO Foundry](http://www.obofoundry.org/ontology/xao.html) needs to be updated, submit an [issue request](https://github.com/OBOFoundry/OBOFoundry.github.io/issues).
